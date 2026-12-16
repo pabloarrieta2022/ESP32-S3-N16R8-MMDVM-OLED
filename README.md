@@ -11,6 +11,10 @@ El ESP32-S3 ejecuta el firmware original, gestiona el módem y la conexión WiFi
 
        
 
+
+https://github.com/user-attachments/assets/97a18613-bcfb-4ba7-b70d-d324559dca7a
+
+
                      
 
 
