@@ -1,3 +1,7 @@
+
+
+
+
 # MMDVM Hotspot — ESP32-S3 N16R8
 
 Adaptación independiente y guía DIY del proyecto [esp32_mmdvm_hotspot](https://github.com/javastraat/esp32_mmdvm_hotspot). Etapa 1 · diciembre de 2026.
@@ -5,7 +9,9 @@ Adaptación independiente y guía DIY del proyecto [esp32_mmdvm_hotspot](https:/
 El ESP32-S3 ejecuta el firmware original, gestiona el módem y la conexión WiFi; la OLED presenta información. No requiere Raspberry Pi ni Pi-Star. Esta publicación documenta la selección del perfil y el procedimiento de construcción; no es un fork ni una redistribución del firmware.
 
 
+       
 
+                      https://github.com/user-attachments/assets/60981286-2b3a-4d41-8a5a-394b6ac0e792
 
 
 
