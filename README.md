@@ -13,6 +13,32 @@ El ESP32-S3 ejecuta el firmware original, gestiona el módem y la conexión WiFi
 | Accesorios | Cable USB de datos, cables Dupont, fuente adecuada |
 | Pruebas | PC Windows y radio DMR |
 
+## Hardware utilizado
+
+<table>
+  <tr>
+    <td align="center">
+      <img src="assets/esp32.jpg" width="220">
+    </td>
+    <td align="center">
+      <img src="assets/mmdvm.jpg" width="220">
+    </td>
+    <td align="center">
+      <img src="assets/oled.jpg" width="220">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>ESP32-S3 N16R8</b></td>
+    <td align="center"><b>MMDVM_HS_Hat</b></td>
+    <td align="center"><b>OLED I2C</b></td>
+  </tr>
+  <tr>
+    <td align="center">16 MB Flash / 8 MB PSRAM</td>
+    <td align="center">Modem digital RF</td>
+    <td align="center">Display de estado</td>
+  </tr>
+</table>
+
 ![Arquitectura](assets/arquitectura.png)
 
 El esquema es funcional, no una fotografía del montaje.
@@ -122,22 +148,6 @@ Reiniciar y comprobar en consola Flash 16 MB, PSRAM 8 MB, OLED y módem. Buscar 
 
 La primera etapa fue considerada satisfactoria por el usuario. Los registros conservados permiten acreditar la compilación; no se atribuyen a esta placa las pruebas de otros prototipos.
 
-## Publicar en GitHub
-
-Este paquete contiene documentación y scripts propios de asistencia. No contiene código fuente ni binarios del firmware original, que deben obtenerse de su repositorio. No se presenta como fork ni como firmware nuevo.
-
-Crear un repositorio vacío en GitHub y subir el contenido de esta carpeta. Si se usa Git:
-
-```bat
-git init
-git add .
-git commit -m "Documentacion inicial N16R8 OLED"
-git branch -M main
-git remote add origin URL_DE_TU_REPOSITORIO
-git push -u origin main
-```
-
-No publicar contraseñas, configuraciones privadas, logs sensibles ni archivos de compilación. Los scripts se ejecutan sobre la carpeta del firmware original y no modifican su código ni sus particiones.
 
 ## Créditos y referencias
 
