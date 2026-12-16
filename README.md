@@ -4,6 +4,12 @@ Adaptación independiente y guía DIY del proyecto [esp32_mmdvm_hotspot](https:/
 
 El ESP32-S3 ejecuta el firmware original, gestiona el módem y la conexión WiFi; la OLED presenta información. No requiere Raspberry Pi ni Pi-Star. Esta publicación documenta la selección del perfil y el procedimiento de construcción; no es un fork ni una redistribución del firmware.
 
+
+
+
+https://github.com/user-attachments/assets/5689805f-b36f-40b0-864a-d2d699dd0eea
+
+
 ## Materiales
 | Componente | Especificación |
 |---|---|
