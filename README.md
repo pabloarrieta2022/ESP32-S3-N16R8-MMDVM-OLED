@@ -15,7 +15,10 @@ ESP32-S3 N16R8 + MMDVM + OLED funcionando.
 <h2 align="center">Video demostrativo</h2>
 
 <div align="center">
-https://github.com/user-attachments/assets/97a18613-bcfb-4ba7-b70d-d324559dca7a
+
+
+https://github.com/user-attachments/assets/4fe7bbaa-334c-4294-8de7-63be76e861d2
+
 
 </div>
                      
