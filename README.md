@@ -1,8 +1,21 @@
+<h1 align="center">MMDVM Hotspot</h1>
 
+<h3 align="center">
+  ESP32-S3 N16R8 + MMDVM + OLED
+</h3>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/ESP32--S3-N16R8-red">
+  <img src="https://img.shields.io/badge/Flash-16MB-blue">
+  <img src="https://img.shields.io/badge/PSRAM-8MB-green">
+  <img src="https://img.shields.io/badge/Display-OLED-orange">
+  <img src="https://img.shields.io/badge/Mode-DMR-purple">
+  <img src="https://img.shields.io/badge/Build-PlatformIO-orange">
+</p>
 
-
-# MMDVM Hotspot — ESP32-S3 N16R8
+<p align="center">
+  Hotspot digital autonomo sin Raspberry Pi ni Pi-Star.
+</p>
 
 Adaptación independiente y guía DIY del proyecto [esp32_mmdvm_hotspot](https://github.com/javastraat/esp32_mmdvm_hotspot). Etapa 1 · diciembre de 2026.
 
